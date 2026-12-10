@@ -24,6 +24,11 @@ while (have_rows('page_modules')) : the_row();
     $opts['container'] = 'none';
   }
 
+  if ('footer' === get_row_layout()) {
+    $opts['container'] = 'none';
+    $opts['padding_y'] = 'py-0';
+  }
+
   // Öffne Section-Hülle nur, wenn Helper existieren – sonst simple Wrapper
   if (function_exists('section_open')) {
     section_open($opts);
@@ -54,6 +59,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'header':
       get_template_part('template-parts/flex/layout', 'header'); break;
+
+    case 'page_title':
+      get_template_part('template-parts/flex/layout', 'page-title'); break;
 
     case 'header_artist':
       get_template_part('template-parts/flex/layout', 'header-artist'); break;
@@ -90,6 +98,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'navigation':
       get_template_part('template-parts/flex/layout', 'navigation'); break;
+
+    case 'footer':
+      get_template_part('template-parts/flex/layout', 'footer'); break;
 
     case 'button_divider':
       get_template_part('template-parts/flex/layout', 'button-divider'); break;

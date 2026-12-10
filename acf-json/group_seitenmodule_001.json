@@ -59,7 +59,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "03 TRACKS & LYRICS",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_intro_kicker",
@@ -2018,7 +2022,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "01 THE ARTIST",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_header_artist_title_20261117",
@@ -2027,7 +2035,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "BEHIND THE ARTIST",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_header_artist_image_20261117",
@@ -2038,7 +2050,11 @@
                             "return_format": "id",
                             "library": "all",
                             "preview_size": "medium",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2078,7 +2094,11 @@
                                     "return_format": "array"
                                 }
                             ],
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_header_album_eyebrow_20261117",
@@ -2087,7 +2107,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "02 THE ALBUM",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_header_album_title_20261117",
@@ -2096,7 +2120,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "INSIDE THE ALBUM",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_header_album_image_20261117",
@@ -2107,7 +2135,11 @@
                             "return_format": "id",
                             "library": "all",
                             "preview_size": "medium",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_header_album_text_20261117",
@@ -2118,7 +2150,11 @@
                             "tabs": "all",
                             "toolbar": "basic",
                             "media_upload": 0,
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2149,7 +2185,11 @@
                             "tabs": "all",
                             "toolbar": "basic",
                             "media_upload": 0,
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_album_details_quote_20261117",
@@ -2157,7 +2197,11 @@
                             "name": "quote",
                             "type": "text",
                             "required": 0,
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_album_details_spotify_link_20261117",
@@ -2166,7 +2210,11 @@
                             "type": "link",
                             "required": 0,
                             "return_format": "array",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_album_details_feature_image_20261117",
@@ -2177,7 +2225,11 @@
                             "return_format": "id",
                             "library": "all",
                             "preview_size": "medium",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2208,7 +2260,11 @@
                             "return_format": "id",
                             "library": "all",
                             "preview_size": "medium",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2237,7 +2293,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "03 TRACKS & LYRICS",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_tracks_title_20261117",
@@ -2246,7 +2306,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "TRACKLIST",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_tracks_items_20261117",
@@ -2264,7 +2328,11 @@
                                     "name": "number",
                                     "type": "text",
                                     "required": 1,
-                                    "wrapper": { "width": "15", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "15",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 },
                                 {
                                     "key": "field_track_name_20261117",
@@ -2272,7 +2340,11 @@
                                     "name": "name",
                                     "type": "text",
                                     "required": 1,
-                                    "wrapper": { "width": "35", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 },
                                 {
                                     "key": "field_track_artist_20261117",
@@ -2280,7 +2352,11 @@
                                     "name": "artist",
                                     "type": "text",
                                     "required": 0,
-                                    "wrapper": { "width": "30", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "30",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 },
                                 {
                                     "key": "field_track_lyrics_link_20261117",
@@ -2289,10 +2365,18 @@
                                     "type": "link",
                                     "required": 0,
                                     "return_format": "array",
-                                    "wrapper": { "width": "20", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "20",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 }
                             ],
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2321,7 +2405,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "04 FAV TRACKS",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_fav_tracks_title_20261117",
@@ -2330,7 +2418,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "FAV TRACKS",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_fav_tracks_items_20261117",
@@ -2348,7 +2440,11 @@
                                     "name": "number",
                                     "type": "text",
                                     "required": 1,
-                                    "wrapper": { "width": "15", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "15",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 },
                                 {
                                     "key": "field_fav_track_name_20261117",
@@ -2356,7 +2452,11 @@
                                     "name": "name",
                                     "type": "text",
                                     "required": 1,
-                                    "wrapper": { "width": "35", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 },
                                 {
                                     "key": "field_fav_track_lyrics_link_20261117",
@@ -2365,10 +2465,18 @@
                                     "type": "link",
                                     "required": 0,
                                     "return_format": "array",
-                                    "wrapper": { "width": "50", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 }
                             ],
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2397,7 +2505,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "LISTEN ON SPOTIFY",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_spotify_link_20261117",
@@ -2406,7 +2518,11 @@
                             "type": "link",
                             "required": 1,
                             "return_format": "array",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2435,7 +2551,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "THE SONG",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_song_introduction_title_20261117",
@@ -2444,7 +2564,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "SONG INTRODUCTION",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_song_introduction_text_20261117",
@@ -2455,7 +2579,11 @@
                             "tabs": "all",
                             "toolbar": "basic",
                             "media_upload": 0,
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2486,7 +2614,11 @@
                             "tabs": "all",
                             "toolbar": "basic",
                             "media_upload": 0,
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2515,7 +2647,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_box_text_20261117",
@@ -2526,7 +2662,11 @@
                             "tabs": "all",
                             "toolbar": "basic",
                             "media_upload": 0,
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2555,7 +2695,11 @@
                             "type": "link",
                             "required": 1,
                             "return_format": "array",
-                            "wrapper": { "width": "100", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2630,6 +2774,56 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_footer_20261210": {
+                    "key": "layout_footer_20261210",
+                    "name": "footer",
+                    "label": "Footer",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_footer_impressum_link_20261210",
+                            "label": "Impressum link",
+                            "name": "impressum_link",
+                            "type": "link",
+                            "instructions": "Link to the legal notice page.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_footer_privacy_link_20261210",
+                            "label": "Privacy link",
+                            "name": "privacy_link",
+                            "type": "link",
+                            "instructions": "Link to the privacy policy page.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Navigation"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_button_divider_20261117": {
                     "key": "layout_button_divider_20261117",
                     "name": "button_divider",
@@ -2643,7 +2837,11 @@
                             "type": "text",
                             "required": 0,
                             "default_value": "Behind the music.",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_button_divider_artist_image_20261117",
@@ -2654,7 +2852,11 @@
                             "return_format": "id",
                             "library": "all",
                             "preview_size": "thumbnail",
-                            "wrapper": { "width": "50", "class": "", "id": "" }
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         },
                         {
                             "key": "field_button_divider_buttons_20261117",
@@ -2674,9 +2876,71 @@
                                     "type": "link",
                                     "required": 1,
                                     "return_format": "array",
-                                    "wrapper": { "width": "100", "class": "", "id": "" }
+                                    "wrapper": {
+                                        "width": "100",
+                                        "class": "",
+                                        "id": ""
+                                    }
                                 }
                             ]
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Navigation"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_page_title_20261210": {
+                    "key": "layout_page_title_20261210",
+                    "name": "page_title",
+                    "label": "Page Title",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_page_title_eyebrow_20261210",
+                            "label": "Eyebrow",
+                            "name": "eyebrow",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "default_value": "LEGAL",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "maxlength": "",
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_page_title_title_20261210",
+                            "label": "Title",
+                            "name": "title",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "default_value": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "maxlength": "",
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
                         }
                     ],
                     "min": "",
@@ -2732,5 +2996,5 @@
             "json"
         ]
     },
-    "modified": 1794930675
+    "modified": 1796923164
 }

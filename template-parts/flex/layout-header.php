@@ -4,6 +4,8 @@
  * ACF fields: branding (text), navigation (repeater of link arrays).
  */
 $branding = get_sub_field('branding') ?: get_bloginfo('name');
+$page_title = get_the_title();
+$show_legal_heading = is_page() && in_array($page_title, ['Impressum', 'Privacy Policy'], true);
 ?>
 <header class="module-header">
   <a class="module-header__branding" href="<?php echo esc_url(home_url('/')); ?>">
@@ -31,3 +33,10 @@ $branding = get_sub_field('branding') ?: get_bloginfo('name');
     </nav>
   <?php endif; ?>
 </header>
+
+<?php if ($show_legal_heading) : ?>
+  <div class="module-header__legal-heading">
+    <p class="module-header__legal-label"><?php echo esc_html__('Legal', 'textdomaintomodify'); ?></p>
+    <h1 class="module-header__legal-title"><?php echo esc_html($page_title); ?></h1>
+  </div>
+<?php endif; ?>
